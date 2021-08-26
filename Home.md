@@ -10,7 +10,7 @@ Details on [Arduino kit requirements](https://github.com/entertainmenttechnology
     
 And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Resources).    
   
-The browser version of [our Slack channel is here]() (though installing the app is recommended).     
+The browser version of [our Slack channel is here](https://mtec-1005-fa21-m.slack.com) (though installing the app is recommended).     
   
 For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).  
   
