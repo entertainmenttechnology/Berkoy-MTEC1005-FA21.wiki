@@ -1,0 +1,22 @@
+# **MTEC 1005 (Mondays) Wiki**  
+  
+_Welcome to our digital home!_  
+
+
+
+Here is our [syllabus](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Syllabus).       
+  
+Details on [Arduino kit requirements](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Arduino-Requirements).  
+    
+And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Resources).    
+  
+The browser version of [our Slack channel is here]() (though installing the app is recommended).     
+  
+For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).  
+  
+_Find details on Slack for accessing our Zoom meetings._     
+  
+## Lab Assignments:     
+[Week 1 (8.30)](https://github.com/entertainmenttechnology/Berkoy-Berkoy-MTEC1005-FA21/wiki/Week-1-(8.30))
+  
+
