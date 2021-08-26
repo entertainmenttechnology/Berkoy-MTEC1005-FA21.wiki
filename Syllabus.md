@@ -12,7 +12,7 @@ When: Mondays 2:30 PM - 5:00 PM
 Location: V-321    
 Professor: Allison Berkoy  
 Course site: https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21         
-Slack: --       
+Slack: https://mtec-1005-fa21-m.slack.com         
 Email: aberkoy@citytech.cuny.edu  
 Office hours: Remotely, Wednesdays and Fridays 12-1 PM, and by appointment        
 _[Sign up for office hours time slots through Calendly](https://calendly.com/aberkoy)_       
