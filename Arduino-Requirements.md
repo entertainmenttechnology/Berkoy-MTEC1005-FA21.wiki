@@ -18,7 +18,7 @@
 (1) [Jumper Wire Male to Male 6" - 28 AWG](https://www.digikey.com/products/en?keywords=%091568-1512-ND)     
 (1) [Jumper Wire Female to Female 6" - 28 AWG](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-12796/1568-1513-ND/5993861)      
 (4) [Tactile Switch Through Hole](https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1825910-6/1632536) (or any switches w/ similar specs)     
-(1) [Wire Stripper / Cutter 10-22 AWG](https://www.digikey.com/product-detail/en/jonard-tools/JIC-1022/K521-ND/1218354)   
+(1) [Wire Stripper / Cutter](https://www.digikey.com/product-detail/en/jonard-tools/JIC-1022/K521-ND/1218354) or [this one also works](https://www.digikey.com/en/products/detail/jonard-tools/JIC-2030/2308356) (or any model that can strip 22 AWG)    
 (1) [22 AWG Hook-Up Wire Solid Yellow 25'](https://www.digikey.com/products/en?keywords=%091568-1564-ND) (or any other color)   
 
 
