@@ -17,6 +17,7 @@ For office hours with your prof, schedule via [Calendly](https://calendly.com/ab
 _Find details on Slack for accessing our Zoom meetings._     
   
 ## Lab Assignments:     
-[Session 1 (8.30)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-1-(8.30))
+[Session 1 (8.30)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-1-(8.30)) 
+[Session 2 (9.13)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-2-(9.13))
   
 
