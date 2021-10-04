@@ -13,7 +13,7 @@ For extra support, find additional video tutorials below and refer to last week'
 _Note that the videos refer to different GitHub repos and final deliverables. Code referred to in these videos can be found under [session 4](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/tree/main/4_Button) in our repo. Always check our current lab PDF for final deliverables for this class._    
 
 **FINAL DELIVERABLES MODIFICATION (as discussed in class 9/27):**     
-Final deliverables have been extended, with additional work time in class on 10/3.  Before 10/3, review all videos and code linked above.          
+Final deliverables have been extended, with additional work time in class on 10/4.  Before 10/4, review all videos and code linked above.          
   
 ## What We Looked at     
 [Janet Cardiff and George Bures Miller exhibition](https://www.luhringaugustine.com/exhibitions/janet-cardiff-and-george-bures-miller6#tab:slideshow;slide:3) happening now in Chelsea through October 23. Electronic sculptures and installations, a range of physical computing applications. Limited capacity, masks required, FREE.
