@@ -134,8 +134,7 @@ _The schedule and content are subject to change as needed._
 * Programming with Arduino: syntax, variables, control structure, operators  
     
 **SESSION 4: M 9/27: MAKING MORE LIGHT**     
-* Addressable LEDs: control, pattern, timing 
-* Beyond binary: light with PWM   
+* Addressable LEDs: control, pattern, timing   
 
 **SESSION 5: M 10/4: SENSITIVE INPUT-- DIGITAL SENSORS**   
 * Working with switches: pushbuttons and digital input 
@@ -144,11 +143,12 @@ _The schedule and content are subject to change as needed._
    
 **(NO CLASS 10/11)**
 
-**SESSION 6: M 10/18: SENSITIVE INPUT-- ANALOGUE SENSORS**   
-* Working with analogue input: potentiometer, LDR, FSR 
+**SESSION 6: M 10/18: SENSITIVE INPUT-- ANALOG SENSORS**     
+* Working with analog input: potentiometer, LDR, FSR   
+* Beyond binary: "analog" output and controlling light with PWM 
 * Reading serial data           
 
-**SESSION 7: M 10/25: MAKING NOISE-- ANALOGUE OUTPUT WITH PIEZO**   
+**SESSION 7: M 10/25: MAKING NOISE-- "ANALOG" OUTPUT WITH PIEZO**   
   * PWM revisited for frequency modulation   
   
 **SESSION 8: M 11/1: MAKING MOVEMENT**   
