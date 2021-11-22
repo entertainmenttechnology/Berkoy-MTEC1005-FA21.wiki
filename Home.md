@@ -26,7 +26,8 @@ _Find details on Slack for accessing our Zoom meetings._
 [Session 7 (10.25)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-7-(10.25))   
 [Session 8 (11.1)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-8-(11.1))      
 [Session 9 (11.9)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-9-(11.8))   
-[Session 10 (11.15)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-10-(11.15)) 
+[Session 10 (11.15)](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Session-10-(11.15))   
+[Final Projects](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/wiki/Final-Projects)
 
 
 
