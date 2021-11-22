@@ -27,4 +27,4 @@ _You are not required to solder from home, but here are some soldering guides if
 * [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/)    
      
 ## WHAT WE LOOKED AT 
-[Inter-face example by Berkoy here](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/tree/main/FP_example).
+Past student final projects and [Inter-face example by Berkoy here](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/tree/main/FP_example).
