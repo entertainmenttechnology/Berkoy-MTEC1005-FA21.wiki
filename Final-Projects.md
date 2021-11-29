@@ -24,7 +24,13 @@ _(Alligator clips + panel mount buttons would be extra purchases and are not req
 _You are not required to solder from home, but here are some soldering guides if wanting to explore further._ 
 * [Soldering Stranded Wires Together](http://www.instructables.com/id/Soldering-wires-together/)    
 * [Soldering Headers, Components, etc](https://youtu.be/QKbJxytERvg)      
-* [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/)    
-     
+* [Adafruit Guide to Excellent Soldering](https://learn.adafruit.com/adafruit-guide-excellent-soldering/)     
+  
+**Working with Photoresistor (LDR, aka light-dependent resistor):**       
+* We have already worked with simple analog sensors. We can apply what we know and use [our code from week 7's Analog_input](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/tree/main/7_Analog_input) to get sensor readings. Modify as needed.    
+* We will need to wire this a little differently than our potentiometer. Check out [sample LDR wiring here](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/blob/main/LDR_wiring/ldr_wiring.png). 
+* Depending on the lighting conditions you are working with, a 330 ohm resistor or a 10k ohm resistor may give you more usable ranges. Try different resistors and see what works best with your project.  
+* For more information on LDR sensors, check out these articles from [Adafruit](https://learn.adafruit.com/photocells/overview) and [SparkFun](https://learn.sparkfun.com/tutorials/sparkfun-inventors-kit-experiment-guide---v40/circuit-1c-photoresistor)
+    
 ## WHAT WE LOOKED AT 
 Past student final projects and [Inter-face example by Berkoy here](https://github.com/entertainmenttechnology/Berkoy-MTEC1005-FA21/tree/main/FP_example).
